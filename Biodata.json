@@ -1,0 +1,23 @@
+[
+ {
+    "nama" : "Fitrul Akbar",
+    "tempat-lahir" : "bandung",
+    "tanggal-lahir" : "2008-03-27",
+    "alamat" : {
+        "jalan" : "jl,tki",
+        "desa" : "sindang palay",
+        "kecamatan" : "margaasih"
+    },
+    "hobi" : [
+        "menonton",
+        "musik",
+        "Game"
+    ],
+    "kontak" : {
+        "email" : "fitrulakbarmarhas@gmail.com",
+        "whatshap" : "0882001833193",
+        "github" : "KopiHitam1z",
+        "instagram" : "Xyzfitrul"
+    }
+}
+]
