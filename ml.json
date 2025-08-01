@@ -1,0 +1,113 @@
+[
+    {
+        "nama" : "Kadita",
+        "role" : "mage",
+        "counters" :{
+                 "1" : "lolita",
+                 "2" : "Ixia",
+                 "3" : "Atlas",
+                 "4" : "Odette",
+                 "5" : "Aamon"
+        },
+
+        "win-rate" : "52.72%",
+        "pick-rate" : "0,79%",
+        "ban-rate" : "0.77%",
+        "skill" : [
+            "Thalassophobia",
+            "Ocean Ode",
+            "Breath Of The Ocean",
+            "Rough Waves"
+        ]
+    },
+    
+     {
+        "nama" : "zhuxin",
+        "role" : "mage",
+        "counters" :{
+                 "1" : "lolita",
+                 "2" : "aamon",
+                 "3" : "natalia",
+                 "4" : "kadita",
+                 "5" : "edith"
+        },
+
+        "win-rate" : "50.68%",
+        "pick-rate" : "0,22%",
+        "ban-rate" : "2.92%",
+        "skill" : [
+            "crimson-butterflies",
+            "flutering-grace",
+            "lantren-flare",
+            "crimson-beacon"
+        ]
+    },
+
+     {
+        "nama" : "Lylia",
+        "role" : "mage",
+        "counters" :{
+                 "1" : "Terizla",
+                 "2" : "Alpha",
+                 "3" : "Chip",
+                 "4" : "Carmila",
+                 "5" : "Claude"
+        },
+
+        "win-rate" : "49.24%",
+        "pick-rate" : "0,37%",
+        "ban-rate" : "0.21%",
+        "skill" : [
+            "Angry Gloom",
+            "Magic Shockwave",
+            "Shadow Energy",
+            "Black Shoes"
+        ]
+    },
+
+     {
+        "nama" : "Pharsa",
+        "role" : "mage",
+        "counters" :{
+                 "1" : "lolita",
+                 "2" : "Baxia",
+                 "3" : "Poveus",
+                 "4" : "Hanabi",
+                 "5" : "Melisa"
+        },
+
+        "win-rate" : "50.22%",
+        "pick-rate" : "1,76%",
+        "ban-rate" : "3.62%",
+        "skill" : [
+            "Spiritual Unity",
+            "Curse Of Crow",
+            "Energy Impact",
+            "Feathered Air Strike",
+            "Wings By Wings"
+        ]
+    },
+
+     {
+        "nama" : "Luo Yi",
+        "role" : "mage",
+        "counters" :{
+                 "1" : "Chip",
+                 "2" : "Estes",
+                 "3" : "Baxia",
+                 "4" : "Popol Kupa",
+                 "5" : "Fredrin"
+        },
+
+        "win-rate" : "49.07%",
+        "pick-rate" : "0,43%",
+        "ban-rate" : "0.22%",
+        "skill" : [
+            "Dualty",
+            "Dispersion",
+            "Rotation",
+            "Diversion"
+        ]
+    }
+
+]
